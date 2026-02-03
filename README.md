@@ -19,3 +19,8 @@ core algorithmic design.
 
 ## Sample Output
 Reward received: Epic Item
+
+## Future Enhancements
+- Integration with verifiable randomness sources
+- UI-based loot box simulation
+- Persistent reward tracking
